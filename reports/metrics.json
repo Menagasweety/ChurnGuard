@@ -1,0 +1,150 @@
+{
+ "best": "Gradient Boosting",
+ "threshold": 0.3300000000000002,
+ "results": {
+  "Dummy": {
+   "baseline_cv": 0.7346467539058252,
+   "train_acc": 0.7346467873624423
+  },
+  "Logistic Regression": {
+   "baseline_cv": 0.802451217570973,
+   "train_acc": 0.806354277600284,
+   "dedicated_cv": 0.8040482205701803,
+   "search_cv": 0.8040480629660159,
+   "final_cv": 0.8040482205701803,
+   "params": {
+    "model__class_weight": "None",
+    "model__C": "0.014251026703029978"
+   },
+   "test": {
+    "accuracy": 0.7984386089425124,
+    "precision": 0.6551724137931034,
+    "recall": 0.5080213903743316
+   }
+  },
+  "Decision Tree": {
+   "baseline_cv": 0.7168980033128396,
+   "train_acc": 0.9980475683351083,
+   "dedicated_cv": 0.788960931503654,
+   "search_cv": 0.7905595105445065,
+   "final_cv": 0.7905595105445065,
+   "params": {
+    "model__min_samples_leaf": "25",
+    "model__max_depth": "5"
+   },
+   "test": {
+    "accuracy": 0.7991483321504613,
+    "precision": 0.6318840579710145,
+    "recall": 0.5828877005347594
+   }
+  },
+  "Random Forest": {
+   "baseline_cv": 0.7942873218481925,
+   "train_acc": 0.9980475683351083,
+   "dedicated_cv": 0.8026296254852239,
+   "search_cv": 0.8029837620429282,
+   "final_cv": 0.8029837620429282,
+   "params": {
+    "model__n_estimators": "200",
+    "model__min_samples_leaf": "10",
+    "model__max_depth": "10"
+   },
+   "test": {
+    "accuracy": 0.8005677785663591,
+    "precision": 0.658703071672355,
+    "recall": 0.516042780748663
+   }
+  },
+  "Gradient Boosting": {
+   "baseline_cv": 0.8012094543586221,
+   "train_acc": 0.8272985445509408,
+   "dedicated_cv": 0.8015642213329846,
+   "search_cv": 0.8051131519099262,
+   "final_cv": 0.8051131519099262,
+   "params": {
+    "model__subsample": "0.7",
+    "model__n_estimators": "264",
+    "model__max_depth": "2",
+    "model__learning_rate": "0.05"
+   },
+   "test": {
+    "accuracy": 0.8005677785663591,
+    "precision": 0.6631578947368421,
+    "recall": 0.5053475935828877
+   }
+  }
+ },
+ "test": {
+  "accuracy": 0.7757274662881476,
+  "precision": 0.5582329317269076,
+  "recall": 0.7433155080213903
+ },
+ "test_default": {
+  "accuracy": 0.8005677785663591,
+  "precision": 0.6631578947368421,
+  "recall": 0.5053475935828877
+ },
+ "confusion": [
+  [
+   815,
+   220
+  ],
+  [
+   96,
+   278
+  ]
+ ],
+ "blank": 11,
+ "dups": 22,
+ "outliers": {
+  "tenure": 0,
+  "MonthlyCharges": 0,
+  "TotalCharges": 0
+ },
+ "rates": {
+  "Contract": {
+   "Month-to-month": 0.427,
+   "One year": 0.113,
+   "Two year": 0.028
+  },
+  "InternetService": {
+   "DSL": 0.19,
+   "Fiber optic": 0.419,
+   "No": 0.074
+  },
+  "PaymentMethod": {
+   "Bank transfer (automatic)": 0.167,
+   "Credit card (automatic)": 0.152,
+   "Electronic check": 0.453,
+   "Mailed check": 0.191
+  },
+  "TechSupport": {
+   "No": 0.312,
+   "Yes": 0.152
+  }
+ },
+ "vif": {
+  "tenure": 5.93,
+  "MonthlyCharges": 3.23,
+  "TotalCharges": 9.68
+ },
+ "errors": {
+  "Month-to-month": 0.351,
+  "One year": 0.12,
+  "Two year": 0.027
+ },
+ "top": [
+  "tenure",
+  "InternetService",
+  "Contract",
+  "TotalCharges",
+  "PaymentMethod"
+ ],
+ "dedicated": {
+  "C": 0.012742749857031334,
+  "ccp_alpha": 0.0008019104152887448,
+  "rf_leaf": 10,
+  "rf_features": "sqrt",
+  "gb_trees": 264
+ }
+}
